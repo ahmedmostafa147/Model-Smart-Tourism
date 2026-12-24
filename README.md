@@ -1,13 +1,14 @@
-# 🗺️ Smart Tourism — Trip Planner Model
+# 🗺️ Smart Tourism: Trip Planner
 
-> Builds day-by-day trip plans that fit your budget, from a dataset of 28k places in 14 Arab countries.
+> Builds day-by-day trip plans (up to 7 days) from a country, cities, interests and a budget.
 
-## Features
-- Input: country, cities, interests survey, number of days, budget
-- TF-IDF matching between interests and places
-- Returns several full plans that stay within budget
+## What it does
+- Matches interests to places with TF-IDF
+- Picks hotels and activities under the daily budget
+- Can return several plans for one request
+- If a plan costs more than the budget, it says how much is missing
 
-## Tech
+## Built with
 Python · FastAPI · scikit-learn · pandas
 
 ## Run it
@@ -15,6 +16,15 @@ Python · FastAPI · scikit-learn · pandas
 pip install -r requirements.txt
 uvicorn main:app --reload
 ```
+
+## The full project
+| Part | Repo |
+|---|---|
+| Mobile app | [smart_tourism](https://github.com/ahmedmostafa147/smart_tourism) |
+| Backend API | [Backend_Smart_Tourism](https://github.com/ahmedmostafa147/Backend_Smart_Tourism) |
+| Trip-plan model | [Model-Smart-Tourism](https://github.com/ahmedmostafa147/Model-Smart-Tourism) |
+| "You may like" model | [model_my_like](https://github.com/ahmedmostafa147/model_my_like) |
+| Dataset | [Arab tourism dataset](https://github.com/ahmedmostafa147/A_data_set_for_14_Arab_countries_that_includes_restaurants_hotels_places) |
 
 ---
 Built by [Ahmed Mostafa](https://github.com/ahmedmostafa147)
