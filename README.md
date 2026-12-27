@@ -27,4 +27,4 @@ uvicorn main:app --reload
 | Dataset | [Arab tourism dataset](https://github.com/ahmedmostafa147/A_data_set_for_14_Arab_countries_that_includes_restaurants_hotels_places) |
 
 ---
-Built by [Ahmed Mostafa](https://github.com/ahmedmostafa147)
+Built by [Ahmed Mustafa](https://github.com/ahmedmostafa147)
